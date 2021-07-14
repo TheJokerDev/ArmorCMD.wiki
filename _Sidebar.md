@@ -1,0 +1,1 @@
+ArmorCMD. Plugin to add commands on interactions with armorstands entities.
